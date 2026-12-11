@@ -97,6 +97,7 @@ Implementations MUST support the following conventional identifiers:
 | `.REALLY` | Increased operator confidence |
 | `.USE_THIS_ONE` | Strong recommendation |
 | `.DO_NOT_DELETE` | Historical artifact of unknown importance |
+} `.OOPS` | Known unsuccessful implementation retained for reasons no longer understood by its author. |
 
 The suffix `FINAL` MUST NOT be interpreted as evidence that no subsequent revisions exist.
 
